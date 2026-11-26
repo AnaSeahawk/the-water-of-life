@@ -1,4 +1,54 @@
 {{ define "main" }}
+  <figure class="wol-hero">
+    <svg viewBox="0 0 1672 941" role="img" aria-labelledby="wol-hero-t">
+      <title id="wol-hero-t">A watercolour: an open journal and old books beside a river valley, a glass of golden water standing in rippling water, the Moon's phases arcing toward the Sun.</title>
+      <defs>
+        <radialGradient id="wol-g-warm"><stop offset="0" stop-color="#fff3c4" stop-opacity=".95"/><stop offset=".45" stop-color="#f4cf6e" stop-opacity=".45"/><stop offset="1" stop-color="#f4cf6e" stop-opacity="0"/></radialGradient>
+        <radialGradient id="wol-g-soft"><stop offset="0" stop-color="#fffbe8" stop-opacity=".9"/><stop offset="1" stop-color="#fffbe8" stop-opacity="0"/></radialGradient>
+        <linearGradient id="wol-g-band" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <clipPath id="wol-c-glass"><path d="M1058 352h247l-8 70c4 40 6 110 0 150-20 26-210 26-230 0-6-40-4-110 0-150z"/></clipPath>
+        <radialGradient id="wol-g-leafmask" gradientUnits="userSpaceOnUse" cx="1672" cy="0" r="520"><stop offset=".62" stop-color="#fff"/><stop offset=".98" stop-color="#000"/></radialGradient>
+        <mask id="wol-m-leaf"><rect width="1672" height="941" fill="url(#wol-g-leafmask)"/></mask>
+      </defs>
+      <image href="{{ "images/hero/water-of-life.webp" | relURL }}" width="1672" height="941" preserveAspectRatio="none"/>
+      <g class="wol-sway" mask="url(#wol-m-leaf)"><image href="{{ "images/hero/water-of-life.webp" | relURL }}" width="1672" height="941" preserveAspectRatio="none"/></g>
+      <g class="wol-light">
+        <circle class="wol-sun" cx="1010" cy="45" r="78" fill="url(#wol-g-warm)"/>
+        <g fill="url(#wol-g-soft)"><circle class="wol-moon" cx="675" cy="185" r="26" style="animation-delay:0.00s"/><circle class="wol-moon" cx="690" cy="155" r="26" style="animation-delay:0.55s"/><circle class="wol-moon" cx="730" cy="115" r="26" style="animation-delay:1.10s"/><circle class="wol-moon" cx="775" cy="85" r="26" style="animation-delay:1.65s"/><circle class="wol-moon" cx="828" cy="60" r="26" style="animation-delay:2.20s"/><circle class="wol-moon" cx="880" cy="42" r="26" style="animation-delay:2.75s"/><circle class="wol-moon" cx="935" cy="32" r="26" style="animation-delay:3.30s"/></g>
+        <g class="wol-ripples" fill="none" stroke="#fff8e2" stroke-width="4">
+          <ellipse cx="1182" cy="560" rx="300" ry="92"/>
+          <ellipse cx="1182" cy="560" rx="300" ry="92"/>
+          <ellipse cx="1182" cy="560" rx="300" ry="92"/>
+        </g>
+        <ellipse class="wol-glow" cx="1182" cy="540" rx="120" ry="70" fill="url(#wol-g-warm)"/>
+        <g clip-path="url(#wol-c-glass)"><rect class="wol-band" x="960" y="330" width="90" height="300" fill="url(#wol-g-band)" transform="skewX(-14)"/></g>
+        <g fill="#fff6d8"><ellipse class="wol-glint" cx="1150" cy="640" rx="40" ry="5" style="animation-delay:0.0s"/><ellipse class="wol-glint" cx="1205" cy="672" rx="32" ry="5" style="animation-delay:0.9s"/><ellipse class="wol-glint" cx="1168" cy="710" rx="46" ry="5" style="animation-delay:1.8s"/><ellipse class="wol-glint" cx="1215" cy="748" rx="28" ry="5" style="animation-delay:2.7s"/><ellipse class="wol-glint" cx="1180" cy="786" rx="36" ry="5" style="animation-delay:3.6s"/></g>
+      </g>
+    </svg>
+  </figure>
+
+    <style>
+    .wol-hero { margin: -1rem calc(50% - min(50vw - 1rem, 29rem)) 2rem; }
+    .wol-hero svg { display: block; width: 100%; height: auto; border-radius: 6px; }
+    .wol-hero * { transform-box: view-box; }
+    .wol-light > * { mix-blend-mode: screen; }
+    .wol-sway { transform-origin: 1672px 0; animation: wol-sway 11s ease-in-out infinite; }
+    .wol-sun { transform-origin: 1010px 45px; animation: wol-breathe 7s ease-in-out infinite; }
+    .wol-moon { opacity: 0; animation: wol-moon 7s ease-in-out infinite; }
+    .wol-ripples ellipse { transform-origin: 1182px 560px; opacity: 0; animation: wol-ripple 9s linear infinite; }
+    .wol-ripples ellipse:nth-child(2) { animation-delay: 3s; }
+    .wol-ripples ellipse:nth-child(3) { animation-delay: 6s; }
+    .wol-glow { transform-origin: 1182px 540px; animation: wol-breathe 6s ease-in-out infinite; }
+    .wol-band { animation: wol-band 10s ease-in-out infinite; }
+    .wol-glint { opacity: 0; animation: wol-glint 4.5s ease-in-out infinite; }
+    @keyframes wol-sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-1.1deg); } }
+    @keyframes wol-breathe { 0%, 100% { opacity: .35; transform: scale(.9); } 50% { opacity: .85; transform: scale(1.08); } }
+    @keyframes wol-moon { 0%, 100% { opacity: 0; } 18% { opacity: .75; } 40% { opacity: 0; } }
+    @keyframes wol-ripple { 0% { transform: scale(.42); opacity: 0; } 15% { opacity: .8; } 100% { transform: scale(1.25); opacity: 0; } }
+    @keyframes wol-band { 0%, 55% { transform: translateX(0); opacity: 0; } 60% { opacity: 1; } 85% { transform: translateX(330px); opacity: 1; } 90%, 100% { transform: translateX(330px); opacity: 0; } }
+    @keyframes wol-glint { 0%, 100% { opacity: 0; } 50% { opacity: .7; } }
+    @media (prefers-reduced-motion: reduce) { .wol-hero * { animation: none !important; } }
+  </style>
   <h1>The Water of Life</h1>
 
   <p>People are already living this practice. Every day, they notice
