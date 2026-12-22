@@ -2,7 +2,7 @@
 title: Share an account
 ---
 
-What did you do? What did you notice? What else was changing?
+What did you do? What did you notice? What else was happening?
 
 That is all an observation needs to be. Two minutes. A few sentences. One
 moment of practice, recorded.

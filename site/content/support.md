@@ -2,30 +2,33 @@
 title: Support the archive
 ---
 
-I come from a family of record-keepers. My great-aunt kept journals
-everywhere she lived — from the coffee fincas of Chiapas to the Arizona
-desert — and those journals are now historical primary sources in
+The Water of Life is kept by [Ana Seahawk](https://anaseahawk.com), with
+[Fiona Gardner](https://fionagardner.org) and
+[Megan Macdonald](https://expansionhealing.ca), and held by
+[Mother Spirit](https://mother-spirit.com/).
+
+Ana comes from a family of record-keepers. Her great-aunt kept journals
+everywhere she lived, from the coffee fincas of Chiapas to the Arizona
+desert, and those journals are now primary historical sources in
 libraries and universities. This archive carries the same impulse.
 
-I am a practitioner myself. I hold this archive by hand — reading each
-submission, listening to the conversations, and caring for the record as
-it grows. There is no grant behind this. No sponsor. No organization.
-Just me, the work, and the conviction that a community's observations
-deserve somewhere to be kept.
+It is held by hand: each submission read, each conversation listened to,
+the record cared for as it grows. There is no grant behind it and no
+sponsor, only the work, and the conviction that a community's
+observations deserve somewhere to be kept.
 
-Running costs are near zero — the archive is hosted free on GitHub. What
-takes time is stewardship: reviewing contributions, transcribing
-interviews, and making sure the archive stays clean, searchable, and
-credible.
+Running costs are near zero, since the archive is hosted free on GitHub.
+What takes time is stewardship: retelling accounts, transcribing
+conversations, and keeping the archive clean, searchable and credible.
 
-If you believe this collective record should exist — whether or not you
-use it yourself — you can help keep it going.
+If this collective record should exist, whether or not you use it
+yourself, a gift helps keep it going.
 
 <div class="support-links">
   <a href="https://www.paypal.com/paypalme/vivarium">PayPal</a>
   <a href="https://wise.com/pay/me/joannel78">Wise</a>
 </div>
 
-Every contribution keeps the work moving. Thank you.
+Every gift keeps the work moving. Thank you.
 
 [anaseahawk.com](https://anaseahawk.com)

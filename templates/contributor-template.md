@@ -1,6 +1,6 @@
 # The Water of Life — Observation Template
 
-What did you do? What did you notice? What else was changing?
+What did you do? What did you notice? What else was happening?
 
 That is all an observation needs to be. Two minutes. A few sentences.
 One moment in your practice, recorded.

@@ -170,8 +170,8 @@ name, related observations may naturally become identifiable as part of
 an ongoing record.
 
 Submissions are deleted once the story has been retold and published.
-Audio recordings from conversations are deleted once the story has been
-retold. Only the retold story enters the public archive.
+Audio recordings from conversations are deleted, with their transcripts,
+once the story has been retold and published. Only the retold story enters the public archive.
 
 ---
 
