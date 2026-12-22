@@ -7,10 +7,11 @@ The Water of Life is kept by [Ana Seahawk](https://anaseahawk.com), with
 [Megan Macdonald](https://expansionhealing.ca), and held by
 [Mother Spirit](https://mother-spirit.com/).
 
-Ana comes from a family of record-keepers. Her great-aunt kept journals
-everywhere she lived, from the coffee fincas of Chiapas to the Arizona
-desert, and those journals are now primary historical sources in
-libraries and universities. This archive carries the same impulse.
+Ana is a practitioner, and comes from a family of record-keepers. A
+great-aunt kept journals everywhere she lived, from the coffee fincas of
+Chiapas to the Arizona desert, and those journals are now primary
+historical sources in libraries and universities. This archive carries
+the same impulse.
 
 It is held by hand: each submission read, each conversation listened to,
 the record cared for as it grows. There is no grant behind it and no
