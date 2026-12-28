@@ -5,7 +5,7 @@ title: "Founding Document"
 
 **Date:** 2026-08-29
 **Founder and steward:** [Ana Seahawk](https://anaseahawk.com)
-**Supported by:** [Fiona Gardner](https://fionagardner.org) and [Megan Macdonald](https://expansionhealing.ca)
+**Supported by:** [Megan Macdonald](https://expansionhealing.ca) and [Fiona Gardner](https://fionagardner.org)
 
 ---
 

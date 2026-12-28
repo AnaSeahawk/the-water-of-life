@@ -6,8 +6,8 @@ editing, in the contributor's own voice.
 
 Read it at [water.mother-spirit.com](https://water.mother-spirit.com/).
 
-Kept by [Ana Seahawk](https://anaseahawk.com), with [Fiona Gardner](https://fionagardner.org)
-and [Megan Macdonald](https://expansionhealing.ca), and held by
+Kept by [Ana Seahawk](https://anaseahawk.com), with [Megan Macdonald](https://expansionhealing.ca)
+and [Fiona Gardner](https://fionagardner.org), and held by
 [Mother Spirit](https://mother-spirit.com/).
 
 ## This repository is the archive's home

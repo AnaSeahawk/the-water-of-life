@@ -3,8 +3,8 @@ title: Privacy & Data
 ---
 
 The Water of Life is a cooperative archive, kept by
-[Ana Seahawk](https://anaseahawk.com), with [Fiona Gardner](https://fionagardner.org)
-and [Megan Macdonald](https://expansionhealing.ca), and held by
+[Ana Seahawk](https://anaseahawk.com), with [Megan Macdonald](https://expansionhealing.ca)
+and [Fiona Gardner](https://fionagardner.org), and held by
 [Mother Spirit](https://mother-spirit.com/).
 
 Contact: [anaseahawk.com](https://anaseahawk.com)
@@ -41,7 +41,7 @@ published, never connected to an account. Taken off the list on request.
 
 - **Published accounts:** open to anyone.
 - **Submissions and the mailing list:** the archive's keepers — Ana,
-  with Fiona and Megan supporting.
+  with Megan and Fiona supporting.
 - **Everyday tools** keep the archive running: email, the form service
   [Formspree](https://formspree.io/legal/privacy-policy), and
   [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement),

@@ -3,8 +3,8 @@ title: Support the archive
 ---
 
 The Water of Life is kept by [Ana Seahawk](https://anaseahawk.com), with
-[Fiona Gardner](https://fionagardner.org) and
-[Megan Macdonald](https://expansionhealing.ca), and held by
+[Megan Macdonald](https://expansionhealing.ca) and
+[Fiona Gardner](https://fionagardner.org), and held by
 [Mother Spirit](https://mother-spirit.com/).
 
 Ana is a practitioner, and comes from a family of record-keepers. A
