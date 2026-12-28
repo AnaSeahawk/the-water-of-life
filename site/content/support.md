@@ -23,8 +23,8 @@ What takes time is stewardship: retelling accounts, transcribing
 conversations, and keeping the archive clean, searchable and credible.
 
 <div class="support-links">
-  <a href="https://www.paypal.com/paypalme/vivarium">PayPal</a>
-  <a href="https://wise.com/pay/me/joannel78">Wise</a>
+  <a href="https://www.paypal.com/paypalme/vivarium" target="_blank" rel="noopener">PayPal</a>
+  <a href="https://wise.com/pay/me/joannel78" target="_blank" rel="noopener">Wise</a>
 </div>
 
 Every gift keeps the work moving. Thank you.
