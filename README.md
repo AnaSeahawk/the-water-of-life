@@ -31,8 +31,8 @@ observations 001–006 were given.
 
 Submissions, drafts and email addresses never enter this repository.
 
-The wording and terms that also appear on other sites are kept in the
-[Golden Document for The Water of Life](https://github.com/AnaSeahawk/website/blob/main/golden/water-of-life.md).
+The wording and terms that also appear on other sites are kept in
+one private document, and changed there first.
 
 ## Contributing
 
